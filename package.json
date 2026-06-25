@@ -1,6 +1,6 @@
 {
     "name": "product-fruits",
-    "version": "1.0.29",
+    "version": "1.1.0",
     "description": "Official npm wrapper for installing Product Fruits in browser environments. A thin loader that injects the Product Fruits script and exposes a typed init/safeExec API. TypeScript supported.",
     "main": "index.js",
     "typings": "types.d.ts",
