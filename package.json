@@ -1,12 +1,39 @@
 {
     "name": "product-fruits",
-    "version": "1.0.27",
-    "description": "",
+    "version": "1.1.0",
+    "description": "Official npm wrapper for installing Product Fruits in browser environments. A thin loader that injects the Product Fruits script and exposes a typed init/safeExec API. TypeScript supported.",
     "main": "index.js",
     "typings": "types.d.ts",
+    "type": "module",
+    "files": [
+        "index.js",
+        "types.d.ts",
+        "readme.md",
+        "LICENSE"
+    ],
     "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1"
+        "test": "echo \"No automated tests yet\" && exit 0"
     },
-    "author": "",
-    "license": "MIT"
+    "keywords": [
+        "product-fruits",
+        "onboarding",
+        "user-onboarding",
+        "product-adoption",
+        "in-app-guidance",
+        "nps",
+        "surveys"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/product-fruits/npm-product-fruits.git"
+    },
+    "homepage": "https://github.com/product-fruits/npm-product-fruits#readme",
+    "bugs": {
+        "url": "https://github.com/product-fruits/npm-product-fruits/issues"
+    },
+    "author": "Product Fruits s.r.o. <dev@productfruits.com> (https://productfruits.com)",
+    "license": "MIT",
+    "engines": {
+        "node": ">=14"
+    }
 }
